@@ -1,0 +1,21 @@
+.venv_entrenamiento/
+.venv/
+__pycache__/
+*.pyc
+_respaldo_antes_de_organizar/
+_respaldo_marca/
+_respaldo_logo/
+diag*.txt
+uso_settings.txt
+claves_settings.txt
+data/
+logs/
+evidencia/
+exportaciones/
+config/settings.json
+dataset/
+dataset_origen/
+Img tomadas en produccion/
+*.pt
+runs/
+*.docx

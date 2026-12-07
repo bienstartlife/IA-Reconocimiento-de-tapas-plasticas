@@ -1,0 +1,21 @@
+{
+  "fecha": "2026-12-07 16:31:06",
+  "fotos_validacion": 8,
+  "exactitud": 1.0,
+  "recall_defectuosa": 1.0,
+  "precision_defectuosa": 1.0,
+  "matriz": [
+    [
+      4,
+      0
+    ],
+    [
+      0,
+      4
+    ]
+  ],
+  "clases": [
+    "buena",
+    "defectuosa"
+  ]
+}

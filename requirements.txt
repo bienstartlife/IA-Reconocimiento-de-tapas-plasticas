@@ -1,0 +1,6 @@
+opencv-python
+numpy
+PySide6
+openpyxl
+reportlab
+ultralytics

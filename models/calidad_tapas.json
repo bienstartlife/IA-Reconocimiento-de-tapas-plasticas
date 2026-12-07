@@ -1,0 +1,27 @@
+{
+  "fecha": "2026-12-07 16:31:05",
+  "modelo_base": "yolov8n-cls.pt",
+  "clases": [
+    "buena",
+    "defectuosa"
+  ],
+  "imgsz": 224,
+  "epocas_max": 50,
+  "umbral_confianza": 0.75,
+  "dataset": {
+    "fecha": "2026-12-07 16:30:13",
+    "clases": {
+      "buena": {
+        "train": 18,
+        "val": 4
+      },
+      "defectuosa": {
+        "train": 18,
+        "val": 4
+      }
+    },
+    "sin_tapa_detectada": 0,
+    "ilegibles": 0
+  },
+  "carpeta_entrenamiento": "C:\\Users\\BienStartLife\\Documents\\Universidad\\Semestre 4\\Inteligencia Artificial ISF4-N\\Reconocimiento de tapas\\models\\runs\\calidad_20261207_163017"
+}
